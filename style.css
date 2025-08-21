@@ -1,0 +1,157 @@
+#main_h{
+    font-family: Delius Swash Caps;
+}
+.hero-section {
+      background: url('./img/doctor-patient.jpg') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+            color:rgb(20, 245, 147);
+      text-align: center;
+      text-shadow: 8px 8px 8px rgb(10, 10, 10);
+    }
+    .hero-section h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+.services-section h2 {
+      text-align: center;
+      font-weight: bold;
+      margin-bottom: 30px;
+      color: #196287;
+    }
+
+    .carousel-item img {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .carousel-caption {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 15px;
+      border-radius: 10px;
+    }
+    #about h2 {
+  font-size: 2rem;
+}
+
+#about p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+#about img {
+  height: 250px;
+  width: 100%;
+  object-fit: cover;
+  
+}
+.doctor-card {
+     width: 100%;               /* full width inside col */
+  max-width: 280px;          /* smaller box size */
+  margin: 0 auto;            /* center the card */
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .doctor-card:hover {
+    transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  }
+  .doctor-card img {
+    
+     height: 400px;             /* fixed image height */
+  width: 100%;               /* same width */
+  object-fit: cover;      
+  }
+  .service-box {
+    background: #fff;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    width: 280px;
+  }
+  
+  .service-box i {
+    transition: transform 0.3s ease;
+  }
+  .service-box:hover i {
+    transform: scale(1.2) rotate(5deg);
+  }
+
+    .branch-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover; /* keeps aspect ratio, fills the box */
+    border-radius: 8px; /* remove or change to 50% if you want circles */
+  }
+
+  .stats {
+  display: flex;
+  justify-content: center;
+  gap: 80px; /* space between items */
+  margin: 50px auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  
+}
+
+.stat-box h2 {
+  font-size: 32px;
+  font-weight: bold;
+  color: #0f2c52;  /* dark navy */
+  margin: 0;
+  
+}
+
+.stat-box h2 span {
+  color: #1ca0dd; /* blue for the + */
+}
+
+.stat-box p {
+  font-size: 16px;
+  color: #4d4949; /* gray text */
+  margin: 5px 0 0 0;
+}
+    footer {
+      background-color: #0a0a23;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    footer h3 {
+      margin-bottom: 15px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    footer p {
+      margin: 5px 0;
+      color: #ccc;
+      font-size: 14px;
+    }
+    .footer-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 20px;
+    }
+    .footer-section {
+      flex: 1 1 250px;
+    }
+    .social-icons a {
+      margin: 0 10px;
+      color: white;
+      font-size: 20px;
+      transition: color 0.3s ease;
+    }
+    .social-icons a:hover {
+      color: skyblue;
+    }
+    .footer-bottom {
+      margin-top: 20px;
+      border-top: 1px solid #333;
+      padding-top: 15px;
+      font-size: 13px;
+      color: #aaa;
+    }
